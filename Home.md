@@ -14,4 +14,4 @@
 ![image](https://github.com/colinwilliamsgithub/datarepproject/assets/123738487/16b6948a-43ec-4d64-b316-939c6a5f407b)
 ### Here you can update the task title, description or deadline.
 ![image](https://github.com/colinwilliamsgithub/datarepproject/assets/123738487/1da6a77b-4370-4725-bc7d-4deac51d28ab)
-### When edit task is pressed, the task is edited and you are returned to the home screen.
+### When the Edit Task button is pressed, the task is edited and you are returned to the home screen.
