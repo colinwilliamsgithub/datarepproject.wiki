@@ -1,0 +1,1 @@
+# These are the basics of how to use the To-Do list app. I hope this wiki page was useful for understanding the functionality of the app.
